@@ -1,7 +1,44 @@
 {
-  "updated_at": "2026-12-09 11:47 UTC",
-  "count": 12,
+  "updated_at": "2026-12-10 14:40 UTC",
+  "count": 13,
   "items": [
+    {
+      "id": "auto-inspire-3239453",
+      "source": "INSPIRE-HEP",
+      "batch": "Batch 1",
+      "tier": "Tier 2",
+      "country": "Europe / Verify",
+      "city": "See Official Call",
+      "institution": "Westlake University",
+      "department": "Discovered via INSPIRE-HEP",
+      "supervisors": "See Official Call",
+      "piEmail": "",
+      "profileUrl": "https://inspirehep.net/jobs/3239453",
+      "topics": "Matched: quantum gravity, black hole, gravitational, non-perturbative",
+      "matchScore": 4.2,
+      "recentPapers": "The Quantum Gravity Group at the Institute for Theoretical Sciences, Westlake University, invites applications for a postdoctoral position in Hangzhou, China. The appointment is for two years, with a flexible start date. We welcom...",
+      "vacancyTitle": "Postdoctoral Position in Quantum Gravity",
+      "appUrl": "https://inspirehep.net/jobs/3239453",
+      "deadlineDate": "2026-12-15",
+      "deadlineText": "Deadline: 2026-12-15",
+      "startDate": "2027",
+      "cycleStatus": "CURRENTLY OPEN",
+      "positionType": "Funded PhD (Verify Contract)",
+      "duration": "3–4 yrs",
+      "salary": "Funded (See listing)",
+      "financialSummary": "Verify salary scale",
+      "examRequired": "Verify",
+      "examDetails": "Auto-tagged by country; verify in portal.",
+      "incomeFlag": "Yellow",
+      "youtubeStatus": "VERIFY — Check national permit rules",
+      "bodybuildingStatus": "VERIFY — Check national permit rules",
+      "freelanceStatus": "VERIFY — Check national permit rules",
+      "workHourRule": "Full-time PhD",
+      "immigrationUrl": "https://inspirehep.net/jobs/3239453",
+      "immigrationEvidence": "Auto-tagged for Europe / Verify. VERIFY exact offer & permit.",
+      "myStatus": "Not Started",
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-10."
+    },
     {
       "id": "auto-inspire-3229765",
       "source": "INSPIRE-HEP",
@@ -37,7 +74,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3229765",
       "immigrationEvidence": "Auto-tagged for Europe / Verify. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-09."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-10."
     },
     {
       "id": "auto-inspire-3236157",
@@ -74,7 +111,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3236157",
       "immigrationEvidence": "Auto-tagged for Spain. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-09."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-10."
     },
     {
       "id": "auto-inspire-3232697",
@@ -111,7 +148,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3232697",
       "immigrationEvidence": "Auto-tagged for Italy. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-09."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-10."
     },
     {
       "id": "auto-inspire-3230869",
@@ -148,7 +185,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3230869",
       "immigrationEvidence": "Auto-tagged for Netherlands. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-09."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-10."
     },
     {
       "id": "auto-inspire-3233724",
@@ -185,7 +222,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3233724",
       "immigrationEvidence": "Auto-tagged for Austria. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-09."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-10."
     },
     {
       "id": "auto-inspire-3231470",
@@ -222,7 +259,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3231470",
       "immigrationEvidence": "Auto-tagged for Europe / Verify. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-09."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-10."
     },
     {
       "id": "auto-inspire-3235755",
@@ -259,7 +296,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3235755",
       "immigrationEvidence": "Auto-tagged for Switzerland. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-09."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-10."
     },
     {
       "id": "auto-inspire-3234297",
@@ -296,7 +333,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3234297",
       "immigrationEvidence": "Auto-tagged for Europe / Verify. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-09."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-10."
     },
     {
       "id": "auto-inspire-3237266",
@@ -333,7 +370,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3237266",
       "immigrationEvidence": "Auto-tagged for Europe / Verify. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-09."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-10."
     },
     {
       "id": "auto-inspire-3231022",
@@ -370,7 +407,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3231022",
       "immigrationEvidence": "Auto-tagged for Europe / Verify. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-09."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-10."
     },
     {
       "id": "auto-hyper-31674",
@@ -407,7 +444,7 @@
       "immigrationUrl": "https://hyperspace.uni-frankfurt.de/2026/11/05/postdoctoral-positions-in-theoretical-physics-bilbao-spain/",
       "immigrationEvidence": "Auto-tagged for Spain. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from Hyperspace-ISGRG on 2026-12-09."
+      "myNotes": "Auto-discovered from Hyperspace-ISGRG on 2026-12-10."
     },
     {
       "id": "auto-hyper-31847",
@@ -444,7 +481,7 @@
       "immigrationUrl": "https://hyperspace.uni-frankfurt.de/2026/12/02/postdoctoral-position-in-gravitational-physics-quantum-gravity-and-foundations-of-physics-madrid-spain/",
       "immigrationEvidence": "Auto-tagged for Spain. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from Hyperspace-ISGRG on 2026-12-09."
+      "myNotes": "Auto-discovered from Hyperspace-ISGRG on 2026-12-10."
     }
   ]
 }
