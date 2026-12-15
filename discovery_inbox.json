@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14 14:37 UTC",
-  "count": 12,
+  "updated_at": "2026-12-15 19:41 UTC",
+  "count": 10,
   "items": [
     {
       "id": "auto-inspire-3239453",
@@ -37,7 +37,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3239453",
       "immigrationEvidence": "Auto-tagged for Europe / Verify. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-14."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-15."
     },
     {
       "id": "auto-inspire-3236157",
@@ -74,7 +74,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3236157",
       "immigrationEvidence": "Auto-tagged for Spain. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-14."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-15."
     },
     {
       "id": "auto-inspire-3232697",
@@ -111,7 +111,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3232697",
       "immigrationEvidence": "Auto-tagged for Italy. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-14."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-15."
     },
     {
       "id": "auto-inspire-3233724",
@@ -148,44 +148,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3233724",
       "immigrationEvidence": "Auto-tagged for Austria. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-14."
-    },
-    {
-      "id": "auto-inspire-3231470",
-      "source": "INSPIRE-HEP",
-      "batch": "Batch 1",
-      "tier": "Tier 2",
-      "country": "Europe / Verify",
-      "city": "See Official Call",
-      "institution": "U. Pisa (main)",
-      "department": "Discovered via INSPIRE-HEP",
-      "supervisors": "See Official Call",
-      "piEmail": "",
-      "profileUrl": "https://inspirehep.net/jobs/3231470",
-      "topics": "Matched: scattering amplitude, conformal field",
-      "matchScore": 3.3,
-      "recentPapers": "Several postdoctoral positions will become available in the Theoretical Physics (CFT and QFT) group at the University of Pisa. Successful candidates will join a research program -- funded by a FIS Advanced Grant from the Italian M...",
-      "vacancyTitle": "Postdoctoral positions in Theoretical Physics",
-      "appUrl": "https://inspirehep.net/jobs/3231470",
-      "deadlineDate": "2026-12-18",
-      "deadlineText": "Deadline: 2026-12-18",
-      "startDate": "2027",
-      "cycleStatus": "CURRENTLY OPEN",
-      "positionType": "Funded PhD (Verify Contract)",
-      "duration": "3–4 yrs",
-      "salary": "Funded (See listing)",
-      "financialSummary": "Verify salary scale",
-      "examRequired": "Verify",
-      "examDetails": "Auto-tagged by country; verify in portal.",
-      "incomeFlag": "Yellow",
-      "youtubeStatus": "VERIFY — Check national permit rules",
-      "bodybuildingStatus": "VERIFY — Check national permit rules",
-      "freelanceStatus": "VERIFY — Check national permit rules",
-      "workHourRule": "Full-time PhD",
-      "immigrationUrl": "https://inspirehep.net/jobs/3231470",
-      "immigrationEvidence": "Auto-tagged for Europe / Verify. VERIFY exact offer & permit.",
-      "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-14."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-15."
     },
     {
       "id": "auto-inspire-3235755",
@@ -222,7 +185,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3235755",
       "immigrationEvidence": "Auto-tagged for Switzerland. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-14."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-15."
     },
     {
       "id": "auto-inspire-3241195",
@@ -259,7 +222,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3241195",
       "immigrationEvidence": "Auto-tagged for France. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-14."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-15."
     },
     {
       "id": "auto-inspire-3234297",
@@ -296,7 +259,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3234297",
       "immigrationEvidence": "Auto-tagged for Europe / Verify. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-14."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-15."
     },
     {
       "id": "auto-inspire-3237266",
@@ -312,7 +275,7 @@
       "profileUrl": "https://inspirehep.net/jobs/3237266",
       "topics": "Matched: quantum gravity, gravitational",
       "matchScore": 3.2,
-      "recentPapers": "Applications are invited for a postdoctoral position at IIT Bombay, working with [your name] on semiclassical approaches to quantum gravity, with a particular focus on the gravitational path integral and connections to quantum inf...",
+      "recentPapers": "Applications are invited for a postdoctoral position at IIT Bombay, working with Pratik Rath on semiclassical approaches to quantum gravity, with a particular focus on the gravitational path integral and connections to quantum inf...",
       "vacancyTitle": "Postdoctoral position in quantum gravity",
       "appUrl": "https://inspirehep.net/jobs/3237266",
       "deadlineDate": "2027-02-28",
@@ -333,27 +296,27 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3237266",
       "immigrationEvidence": "Auto-tagged for Europe / Verify. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-14."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-15."
     },
     {
-      "id": "auto-inspire-3231022",
+      "id": "auto-inspire-3242186",
       "source": "INSPIRE-HEP",
       "batch": "Batch 1",
       "tier": "Tier 2",
       "country": "Europe / Verify",
       "city": "See Official Call",
-      "institution": "Beijing, Inst. High Energy Phys.",
+      "institution": "Lomonosov Moscow State U.",
       "department": "Discovered via INSPIRE-HEP",
       "supervisors": "See Official Call",
       "piEmail": "",
-      "profileUrl": "https://inspirehep.net/jobs/3231022",
-      "topics": "Matched: scattering amplitude, gravitational",
-      "matchScore": 3.2,
-      "recentPapers": "The Zhewei Yin Group at the Institute of High Energy Physics (IHEP), Chinese Academy of Sciences (CAS), invites applications for one or more postdoctoral positions in theoretical physics, with a preferred start date in fall 2027. ...",
-      "vacancyTitle": "Postdoctoral Position in Theoretical Physics",
-      "appUrl": "https://inspirehep.net/jobs/3231022",
-      "deadlineDate": "2027-04-01",
-      "deadlineText": "Deadline: 2027-04-01",
+      "profileUrl": "https://inspirehep.net/jobs/3242186",
+      "topics": "Matched: holograph, conformal field",
+      "matchScore": 3.4,
+      "recentPapers": "The Institute for Theoretical and Mathematical Physics (ITMP) of the M.V. Lomonosov Moscow State University (MSU) invites applications for senior researcher (professorial level) positions in Theoretical and Mathematical Physics st...",
+      "vacancyTitle": "Long term senior researcher position",
+      "appUrl": "https://inspirehep.net/jobs/3242186",
+      "deadlineDate": "2027-03-01",
+      "deadlineText": "Deadline: 2027-03-01",
       "startDate": "2027",
       "cycleStatus": "CURRENTLY OPEN",
       "positionType": "Funded PhD (Verify Contract)",
@@ -367,47 +330,10 @@
       "bodybuildingStatus": "VERIFY — Check national permit rules",
       "freelanceStatus": "VERIFY — Check national permit rules",
       "workHourRule": "Full-time PhD",
-      "immigrationUrl": "https://inspirehep.net/jobs/3231022",
+      "immigrationUrl": "https://inspirehep.net/jobs/3242186",
       "immigrationEvidence": "Auto-tagged for Europe / Verify. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-14."
-    },
-    {
-      "id": "auto-hyper-31674",
-      "source": "Hyperspace-ISGRG",
-      "batch": "Batch 6",
-      "tier": "Tier 2",
-      "country": "Spain",
-      "city": "See Official Call",
-      "institution": "Postdoctoral Positions in theoretical physics, Bilbao, Spain",
-      "department": "Discovered via Hyperspace-ISGRG",
-      "supervisors": "See Official Call",
-      "piEmail": "",
-      "profileUrl": "https://hyperspace.uni-frankfurt.de/2026/11/05/postdoctoral-positions-in-theoretical-physics-bilbao-spain/",
-      "topics": "Matched: quantum gravity, black hole, gravitational",
-      "matchScore": 3.7,
-      "recentPapers": "Applications are invited for up to three (3) postdoctoral positions in theoretical physics at the Department of Physics of the University of the Basque Country (EHU) with an expected starting date around September 2027. The positi...",
-      "vacancyTitle": "Postdoctoral Positions in theoretical physics, Bilbao, Spain",
-      "appUrl": "https://hyperspace.uni-frankfurt.de/2026/11/05/postdoctoral-positions-in-theoretical-physics-bilbao-spain/",
-      "deadlineDate": "",
-      "deadlineText": "Open Call — Verify deadline in link",
-      "startDate": "2027",
-      "cycleStatus": "CURRENTLY OPEN",
-      "positionType": "Funded PhD (Verify Contract)",
-      "duration": "3–4 yrs",
-      "salary": "Funded (See listing)",
-      "financialSummary": "Verify salary scale",
-      "examRequired": "No (Direct)",
-      "examDetails": "Auto-tagged by country; verify in portal.",
-      "incomeFlag": "Yellow",
-      "youtubeStatus": "Requires Spanish Law 53/1984 incompatibility clearance",
-      "bodybuildingStatus": "Requires Spanish Law 53/1984 incompatibility clearance",
-      "freelanceStatus": "Requires Spanish Law 53/1984 incompatibility clearance",
-      "workHourRule": "37.5h/wk contract",
-      "immigrationUrl": "https://hyperspace.uni-frankfurt.de/2026/11/05/postdoctoral-positions-in-theoretical-physics-bilbao-spain/",
-      "immigrationEvidence": "Auto-tagged for Spain. VERIFY exact offer & permit.",
-      "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from Hyperspace-ISGRG on 2026-12-14."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-15."
     },
     {
       "id": "auto-hyper-31847",
@@ -444,7 +370,7 @@
       "immigrationUrl": "https://hyperspace.uni-frankfurt.de/2026/12/02/postdoctoral-position-in-gravitational-physics-quantum-gravity-and-foundations-of-physics-madrid-spain/",
       "immigrationEvidence": "Auto-tagged for Spain. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from Hyperspace-ISGRG on 2026-12-14."
+      "myNotes": "Auto-discovered from Hyperspace-ISGRG on 2026-12-15."
     }
   ]
 }
