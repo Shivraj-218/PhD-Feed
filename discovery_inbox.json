@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22 06:53 UTC",
-  "count": 8,
+  "updated_at": "2026-12-23 06:20 UTC",
+  "count": 7,
   "items": [
     {
       "id": "auto-inspire-3241195",
@@ -37,7 +37,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3241195",
       "immigrationEvidence": "Auto-tagged for France. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-22."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-23."
     },
     {
       "id": "auto-inspire-3246005",
@@ -74,7 +74,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3246005",
       "immigrationEvidence": "Auto-tagged for Belgium. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-22."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-23."
     },
     {
       "id": "auto-inspire-3245552",
@@ -111,44 +111,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3245552",
       "immigrationEvidence": "Auto-tagged for Europe / Verify. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-22."
-    },
-    {
-      "id": "auto-inspire-3234297",
-      "source": "INSPIRE-HEP",
-      "batch": "Batch 1",
-      "tier": "Tier 2",
-      "country": "Europe / Verify",
-      "city": "See Official Call",
-      "institution": "Szczecin U.",
-      "department": "Discovered via INSPIRE-HEP",
-      "supervisors": "See Official Call",
-      "piEmail": "",
-      "profileUrl": "https://inspirehep.net/jobs/3234297",
-      "topics": "Matched: quantum gravity, black hole",
-      "matchScore": 3.3,
-      "recentPapers": "The Szczecin Cosmology Group at the Institute of Physics of the University of Szczecin is seeking highly motivated candidates in pursuing a PhD in cosmology within our group. Some of the research topics studied in our group are: a...",
-      "vacancyTitle": "PhD positions @Szczecin Cosmology Group",
-      "appUrl": "https://inspirehep.net/jobs/3234297",
-      "deadlineDate": "2027-02-28",
-      "deadlineText": "Deadline: 2027-02-28",
-      "startDate": "2027",
-      "cycleStatus": "CURRENTLY OPEN",
-      "positionType": "Funded PhD (Verify Contract)",
-      "duration": "3–4 yrs",
-      "salary": "Funded (See listing)",
-      "financialSummary": "Verify salary scale",
-      "examRequired": "Verify",
-      "examDetails": "Auto-tagged by country; verify in portal.",
-      "incomeFlag": "Yellow",
-      "youtubeStatus": "VERIFY — Check national permit rules",
-      "bodybuildingStatus": "VERIFY — Check national permit rules",
-      "freelanceStatus": "VERIFY — Check national permit rules",
-      "workHourRule": "Full-time PhD",
-      "immigrationUrl": "https://inspirehep.net/jobs/3234297",
-      "immigrationEvidence": "Auto-tagged for Europe / Verify. VERIFY exact offer & permit.",
-      "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-22."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-23."
     },
     {
       "id": "auto-inspire-3237266",
@@ -185,7 +148,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3237266",
       "immigrationEvidence": "Auto-tagged for Europe / Verify. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-22."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-23."
     },
     {
       "id": "auto-inspire-3242186",
@@ -222,7 +185,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3242186",
       "immigrationEvidence": "Auto-tagged for Europe / Verify. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-22."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-23."
     },
     {
       "id": "auto-hyper-31956",
@@ -259,7 +222,7 @@
       "immigrationUrl": "https://hyperspace.uni-frankfurt.de/2026/12/17/postdoctoral-scholarships-in-theoretical-physics-at-dias/",
       "immigrationEvidence": "Auto-tagged for Ireland. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from Hyperspace-ISGRG on 2026-12-22."
+      "myNotes": "Auto-discovered from Hyperspace-ISGRG on 2026-12-23."
     },
     {
       "id": "auto-hyper-31847",
@@ -296,7 +259,7 @@
       "immigrationUrl": "https://hyperspace.uni-frankfurt.de/2026/12/02/postdoctoral-position-in-gravitational-physics-quantum-gravity-and-foundations-of-physics-madrid-spain/",
       "immigrationEvidence": "Auto-tagged for Spain. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from Hyperspace-ISGRG on 2026-12-22."
+      "myNotes": "Auto-discovered from Hyperspace-ISGRG on 2026-12-23."
     }
   ]
 }
