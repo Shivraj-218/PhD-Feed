@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23 06:20 UTC",
-  "count": 7,
+  "updated_at": "2026-12-24 06:30 UTC",
+  "count": 8,
   "items": [
     {
       "id": "auto-inspire-3241195",
@@ -37,7 +37,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3241195",
       "immigrationEvidence": "Auto-tagged for France. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-23."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-24."
     },
     {
       "id": "auto-inspire-3246005",
@@ -74,7 +74,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3246005",
       "immigrationEvidence": "Auto-tagged for Belgium. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-23."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-24."
     },
     {
       "id": "auto-inspire-3245552",
@@ -111,7 +111,44 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3245552",
       "immigrationEvidence": "Auto-tagged for Europe / Verify. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-23."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-24."
+    },
+    {
+      "id": "auto-inspire-3247476",
+      "source": "INSPIRE-HEP",
+      "batch": "Batch 6",
+      "tier": "Tier 1",
+      "country": "Sweden",
+      "city": "See Official Call",
+      "institution": "Uppsala U. (main)",
+      "department": "Discovered via INSPIRE-HEP",
+      "supervisors": "See Official Call",
+      "piEmail": "",
+      "profileUrl": "https://inspirehep.net/jobs/3247476",
+      "topics": "Matched: scattering amplitude, black hole, gravitational",
+      "matchScore": 3.7,
+      "recentPapers": "Three PhD positions in theoretical physics at Uppsala University, Sweden. The PhD positions are within the Division of Theoretical Physics, one of the 10 divisions within the Department of Physics and Astronomy of Uppsala Universi...",
+      "vacancyTitle": "Three PhD Positions in Theoretical Physics",
+      "appUrl": "https://inspirehep.net/jobs/3247476",
+      "deadlineDate": "2027-02-15",
+      "deadlineText": "Deadline: 2027-02-15",
+      "startDate": "2027",
+      "cycleStatus": "CURRENTLY OPEN",
+      "positionType": "Funded PhD (Verify Contract)",
+      "duration": "3–4 yrs",
+      "salary": "Funded (See listing)",
+      "financialSummary": "Verify salary scale",
+      "examRequired": "No",
+      "examDetails": "Auto-tagged by country; verify in portal.",
+      "incomeFlag": "Green",
+      "youtubeStatus": "Allowed (F-skatt sole trader legal on doctoral permit)",
+      "bodybuildingStatus": "Allowed (F-skatt sole trader legal on doctoral permit)",
+      "freelanceStatus": "Allowed (F-skatt sole trader legal on doctoral permit)",
+      "workHourRule": "Full-time PhD; free side business",
+      "immigrationUrl": "https://inspirehep.net/jobs/3247476",
+      "immigrationEvidence": "Auto-tagged for Sweden. VERIFY exact offer & permit.",
+      "myStatus": "Not Started",
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-24."
     },
     {
       "id": "auto-inspire-3237266",
@@ -148,7 +185,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3237266",
       "immigrationEvidence": "Auto-tagged for Europe / Verify. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-23."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-24."
     },
     {
       "id": "auto-inspire-3242186",
@@ -185,7 +222,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3242186",
       "immigrationEvidence": "Auto-tagged for Europe / Verify. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-23."
+      "myNotes": "Auto-discovered from INSPIRE-HEP on 2026-12-24."
     },
     {
       "id": "auto-hyper-31956",
@@ -222,7 +259,7 @@
       "immigrationUrl": "https://hyperspace.uni-frankfurt.de/2026/12/17/postdoctoral-scholarships-in-theoretical-physics-at-dias/",
       "immigrationEvidence": "Auto-tagged for Ireland. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from Hyperspace-ISGRG on 2026-12-23."
+      "myNotes": "Auto-discovered from Hyperspace-ISGRG on 2026-12-24."
     },
     {
       "id": "auto-hyper-31847",
@@ -259,7 +296,7 @@
       "immigrationUrl": "https://hyperspace.uni-frankfurt.de/2026/12/02/postdoctoral-position-in-gravitational-physics-quantum-gravity-and-foundations-of-physics-madrid-spain/",
       "immigrationEvidence": "Auto-tagged for Spain. VERIFY exact offer & permit.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered from Hyperspace-ISGRG on 2026-12-23."
+      "myNotes": "Auto-discovered from Hyperspace-ISGRG on 2026-12-24."
     }
   ]
 }
