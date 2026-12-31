@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 06:56 UTC",
+  "updated_at": "2026-12-31 06:58 UTC",
   "scraper_version": "2.0",
   "count": 5,
   "sources_stats": {
@@ -47,7 +47,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3225552",
       "immigrationEvidence": "Auto-tagged for Germany. VERIFY exact offer & permit wording.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered by scraper v2 from INSPIRE-HEP on 2026-12-30."
+      "myNotes": "Auto-discovered by scraper v2 from INSPIRE-HEP on 2026-12-31."
     },
     {
       "id": "auto-inspire-3246005",
@@ -84,7 +84,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3246005",
       "immigrationEvidence": "Auto-tagged for Belgium. VERIFY exact offer & permit wording.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered by scraper v2 from INSPIRE-HEP on 2026-12-30."
+      "myNotes": "Auto-discovered by scraper v2 from INSPIRE-HEP on 2026-12-31."
     },
     {
       "id": "auto-inspire-3247476",
@@ -121,7 +121,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3247476",
       "immigrationEvidence": "Auto-tagged for Sweden. VERIFY exact offer & permit wording.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered by scraper v2 from INSPIRE-HEP on 2026-12-30."
+      "myNotes": "Auto-discovered by scraper v2 from INSPIRE-HEP on 2026-12-31."
     },
     {
       "id": "auto-inspire-3234297",
@@ -158,7 +158,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3234297",
       "immigrationEvidence": "Auto-tagged for Verify Country. VERIFY exact offer & permit wording.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered by scraper v2 from INSPIRE-HEP on 2026-12-30."
+      "myNotes": "Auto-discovered by scraper v2 from INSPIRE-HEP on 2026-12-31."
     },
     {
       "id": "auto-inspire-3184144",
@@ -195,7 +195,7 @@
       "immigrationUrl": "https://inspirehep.net/jobs/3184144",
       "immigrationEvidence": "Auto-tagged for Verify Country. VERIFY exact offer & permit wording.",
       "myStatus": "Not Started",
-      "myNotes": "Auto-discovered by scraper v2 from INSPIRE-HEP on 2026-12-30."
+      "myNotes": "Auto-discovered by scraper v2 from INSPIRE-HEP on 2026-12-31."
     }
   ]
 }
